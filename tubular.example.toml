@@ -1,0 +1,10 @@
+output_dir = "~/floor2-media/music-videos"
+min_height = 1080
+fallback_height = 720
+allow_best_available = true   # if no 1080p/720p, accept best of any height
+strict_min_height = false     # if true, skip tracks lacking min_height
+fallback_to_lyric = true      # accept lyric / fanedit videos
+providers = ["youtube"]
+search_per_track = 8
+write_nfo = true
+# cookies_from_browser = "firefox"
